@@ -34,5 +34,5 @@ export default defineConfig({
     },
   },
   integrations: [react()],
-  adapter: node({ mode: "standalone" }),
+  adapter: node({ mode: "standalone", port: parseInt(process.env.PORT ?? "8080") }),
 });
