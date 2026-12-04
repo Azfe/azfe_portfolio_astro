@@ -23,7 +23,7 @@ cp .env.example .env.local
 
 | Variable           | Descripcion                     | Ejemplo                        |
 | ------------------ | ------------------------------- | ------------------------------ |
-| `PUBLIC_API_URL`   | URL base de la API del backend  | `http://localhost:8000/api/v1` |
+| `PUBLIC_API_URL`   | URL base de la API del backend  | `http://localhost:8080/api/v1` |
 | `PUBLIC_SITE_URL`  | URL del sitio (sin barra final) | `http://localhost:4321`        |
 | `PUBLIC_SITE_NAME` | Nombre del sitio                | `Azfe.dev`                     |
 
