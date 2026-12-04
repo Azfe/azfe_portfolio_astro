@@ -284,7 +284,7 @@ describe("CV — idiomas: etiquetas CEFR", () => {
   it("los idiomas de fallback usan niveles CEFR válidos", () => {
     const fallbackLanguages: Pick<Language, "name" | "proficiency">[] = [
       { name: "Español", proficiency: "c2" },
-      { name: "Inglés", proficiency: "b2" },
+      { name: "Inglés", proficiency: "b1" },
     ];
 
     for (const lang of fallbackLanguages) {
